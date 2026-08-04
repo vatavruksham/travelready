@@ -1,0 +1,16 @@
+{
+  "name": "TravelReady — AI Travel Checklist",
+  "short_name": "TravelReady",
+  "description": "Never forget a travel essential with AI — smart packing lists tailored to trip, weather, and activities.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4fbfb",
+  "theme_color": "#0d9488",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
