@@ -6,8 +6,7 @@ import Button from '../components/ui/Button';
 import { ArrowRight } from 'lucide-react';
 
 export default function Features() {
-  useDocumentTitle(
-    'Features',
+  useDocumentTitle('Features',
     'Explore TravelReady AI checklist features — smart lists, weather-aware packing, docs reminders, sharing, templates, and offline PDF export.'
   );
 

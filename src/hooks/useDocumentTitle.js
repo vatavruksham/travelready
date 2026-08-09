@@ -1,12 +1,12 @@
 import { useEffect } from 'react';
 
-const DEFAULT_TITLE = 'TravelReady — AI Travel Checklist';
+const DEFAULT_TITLE = 'TravelReady - AI Travel Checklist';
 
 export default function useDocumentTitle(title, description) {
   useEffect(() => {
     const previousTitle = document.title;
 
-    document.title = title ? `${title} | TravelReady` : DEFAULT_TITLE;
+    document.title = title ? `${title} - TravelReady` : DEFAULT_TITLE;
 
     let metaDescription = document.querySelector('meta[name="description"]');
     const previousDescription = metaDescription
