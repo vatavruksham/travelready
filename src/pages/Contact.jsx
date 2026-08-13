@@ -83,10 +83,10 @@ export default function Contact() {
               <span className="text-sm text-ink-soft">
                 Or email us directly at{' '}
                 <a
-                  href="mailto:support@travelready.app"
+                  href="mailto:support@travelready.help"
                   className="text-primary font-medium hover:underline"
                 >
-                  support@travelready.app
+                  support@travelready.help
                 </a>
               </span>
             </div>

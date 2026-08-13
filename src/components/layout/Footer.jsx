@@ -44,10 +44,10 @@ export default function Footer() {
             </p>
             <p className="text-sm text-ink-soft">
               <a
-                href="mailto:support@travelready.app"
+                href="mailto:support@travelready.help"
                 className="transition-colors duration-300 hover:text-primary"
               >
-                support@travelready.app
+                support@travelready.help
               </a>
             </p>
           </div>
@@ -111,7 +111,7 @@ export default function Footer() {
 
         <div className="mt-8 border-t border-primary/10 pt-8 text-center">
           <p className="text-sm text-ink-muted">
-            TravelReady @ 2026 | All rights reserved.
+            © 2026 TravelReady. All rights reserved.
           </p>
         </div>
       </div>
